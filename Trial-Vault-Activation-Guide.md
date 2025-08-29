@@ -4,7 +4,7 @@ In this modpack, you can use a **special ritual** involving a **Copper Grate** b
 
 ---
 
-## 🔑 Requirements
+## Requirements
 1. **Time of Day**  
    - The ritual **only works at night**.  
    - If you try during the day, you’ll get a message:  
@@ -24,7 +24,7 @@ In this modpack, you can use a **special ritual** involving a **Copper Grate** b
 
 ---
 
-## 🧱 Valid Corner Blocks & Their Trials
+## Valid Corner Blocks & Their Trials
 The corner blocks determine **which mob trial** the spawner will summon.
 
 | Corner Block                      | Trial Spawned   |
@@ -40,19 +40,19 @@ The corner blocks determine **which mob trial** the spawner will summon.
 | Dark Oak Log                      | Pillager        |
 | Emerald Block                     | Vindicator → Evoker (special case) |
 
-> ⚠️ **Note:** All four corner blocks must match. If they don’t, you’ll see:  
+> **Note:** All four corner blocks must match. If they don’t, you’ll see:  
 > *"All corner blocks must match."*
 
 ---
 
-## ⚔️ Special Case – Vindicator → Evoker
+## Special Case – Vindicator → Evoker
 If you use **Emerald Blocks** as the corner blocks:
 - The **normal trial spawner** will summon **Vindicators**.  
 - The **ominous trial spawner** (harder variant) will summon **Evokers**.  
 
 ---
 
-## ▶️ How to Activate
+## How to Activate
 1. Build the structure under the **Copper Grate**.  
 2. Hold a **Trial Key** in your main hand.  
 3. Right-click the **Copper Grate at night**.  
@@ -66,7 +66,7 @@ If anything is wrong, the game will tell you what’s missing or incorrect.
 
 ---
 
-## ✅ Summary
+## Summary
 - Must be **nighttime**.  
 - Must use a **Trial Key**.  
 - Correct **Copper-based structure** with **matching corners**.  
