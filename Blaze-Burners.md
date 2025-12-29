@@ -1,0 +1,1 @@
+Since you can not enter a nether portal until the late game, the conventional way to obtain a blaze burner does not exist until you have access to blaze trial spawners. All you need to do to obtain an active blaze burner is to right click an empty one on the portal block. You will get a message in chat and the empty one will be changed to an active one.
