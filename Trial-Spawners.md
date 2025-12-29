@@ -16,8 +16,30 @@ The following entries on this table denote every custom trial spawner you can co
 | Cave Spider | Oak Planks |
 | Creeper | Grass Block |
 | Drowned | Gravel |
+| Enderman | End Stone |
 | Ghast | Soul Soil |
+| Guardian | Dark Prismarine |
+| Hoglin | Crimson Nylium |
 | Husk | Chiseled Sandstone |
+| Magma Cube | Magma Block |
+| Phantom | Lime Wool |
 | Piglin | Chiseled Polished Blackstone |
 | Pillager | Dark Oak Log |
+| Shulker | Purpur Block |
 | Silverfish | Stone Bricks |
+| Skeleton | Bone Block |
+| Slime | Moss Block |
+| Spider | White Wool |
+| Stray | Packed Ice |
+| Witch | Spruce Planks |
+| Wither Skeleton | Coal Block |
+| Zombie | Mossy Cobblestone |
+
+The following entries on this table denote every custom ominous trial spawner you can construct.
+| **Entity** | **Corner Block** |
+| :---: | :---: |
+| Elder Guardian | Dark Prismarine |
+| Evoker | Emerald Block |
+| Piglin Brute | Chiseled Polished Blackstone |
+| Ravager | Dark Oak Log |
+| Warden | Sculk |
