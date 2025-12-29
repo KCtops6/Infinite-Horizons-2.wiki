@@ -5,7 +5,7 @@ The item you need is a **Trial Core** item. These are rare player kill drops fro
 ## Construction
 The first layer of the structure is a three by three square. The middle block is a **Block of Copper** and the side blocks are **Chiseled Copper** blocks. The corners depend on the type of spawner you want to create. On top of the copper block is where the dormant trial spawner is placed.
 ## Activation
-Once you have constructed your trial spawner, the player right clicks the trial core on the dormant trial spawner around midnight.
+Once you have constructed your trial spawner, the player right clicks the trial core on the dormant trial spawner around midnight. Certain trial spawners can be only created when the player has the _Trial Omen_ effect.
 # Trial Spawner List
 The following entries on this table denote every custom trial spawner you can construct.
 | **Entity** | **Corner Block** |
