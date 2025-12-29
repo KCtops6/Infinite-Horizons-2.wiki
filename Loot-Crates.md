@@ -1,0 +1,1 @@
+Infinite Horizons 2 utilizes loot crates that are mainly meant to simulate opening chests that you would find in usual structures. The following table summarizes key information:
