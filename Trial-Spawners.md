@@ -7,12 +7,17 @@ The first layer of the structure is a three by three square. The middle block is
 ## Activation
 Once you have constructed your trial spawner, the player right clicks the trial core on the dormant trial spawner around midnight.
 # Trial Spawner List
-The following entries on this page denote every custom trial spawner you can construct.
-## Blaze
-The blaze is a key entity that the player needs as the nether is unreachable until late game. The corner types must be **Nether Bricks**.
-## Breeze
-The breeze is a key entity that the player will likely want first. The corner types must be **Chiseled Tuff**.
-## Husk
-The husk does not spawn in the conventional superflat environment. The corner types must be **Chiseled Sandstone**.
-## Slime
-Since natural slime spawning is disabled in Infinite Horizons, a trial spawner must be made for a consistent supply of slime. The corner types must be **Moss Block**.
+The following entries on this table denote every custom trial spawner you can construct.
+| **Entity** | **Corner Block** |
+| :---: | :---: |
+| Blaze | Nether Bricks |
+| Bogged | Mycellium |
+| Breeze | Chiseled Tuff |
+| Cave Spider | Oak Planks |
+| Creeper | Grass Block |
+| Drowned | Gravel |
+| Ghast | Soul Soil |
+| Husk | Chiseled Sandstone |
+| Piglin | Chiseled Polished Blackstone |
+| Pillager | Dark Oak Log |
+| Silverfish | Stone Bricks |
